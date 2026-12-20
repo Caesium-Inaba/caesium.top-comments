@@ -1,0 +1,12 @@
+{
+  "origins": [
+    "https://caesium.top",
+    "http://127.0.0.1:8081",
+    "http://localhost:8081"
+  ],
+  "originsRegex": [
+    "http://127\\.0\\.0\\.1:[0-9]+",
+    "http://localhost:[0-9]+"
+  ],
+  "defaultCommentOrder": "oldest"
+}
